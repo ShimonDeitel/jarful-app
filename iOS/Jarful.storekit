@@ -1,0 +1,29 @@
+{
+  "identifier" : "jarful",
+  "nonRenewingSubscriptions" : [],
+  "products" : [
+    {
+      "displayPrice" : "2.99",
+      "familyShareable" : false,
+      "internalID" : "jarful_pro_unlock",
+      "localizations" : [
+        {
+          "description" : "Unlocks unlimited compliments kept in your jar",
+          "displayName" : "Jarful Pro",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "jarful_pro_unlock",
+      "referenceName" : "Jarful Pro Unlock",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : {
+    "_askToBuyEnabled" : false
+  },
+  "subscriptionGroups" : [],
+  "version" : {
+    "major" : 3,
+    "minor" : 0
+  }
+}

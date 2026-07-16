@@ -1,0 +1,572 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		34022DD5886FB3897A87A4D3 /* JarfulStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADEF9E5BD0F08C836D957995 /* JarfulStore.swift */; };
+		43AD3E6A69E72BC81564BDC5 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4C3F893AC94DB2C80E704BA /* Theme.swift */; };
+		4B616FBB6712B07A837C10E3 /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D372A8581AB63AE3CCB82312 /* PaywallView.swift */; };
+		4C2BD600579290F975889CB7 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 68150A78EB963B9FC919A4E1 /* Assets.xcassets */; };
+		9DDDB0A3EE2C56DC0D529022 /* JarfulModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = D34A73D21CFD436D298A4DF0 /* JarfulModels.swift */; };
+		AC2A6F14CFEFFB73C8E86710 /* Jarful.storekit in Resources */ = {isa = PBXBuildFile; fileRef = B67F9F1FFA10E0AF0C77B132 /* Jarful.storekit */; };
+		B59A9D44A6DD900BE65F3991 /* JarfulUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1070F8DDB2AED58761850DC7 /* JarfulUITests.swift */; };
+		B7861C8AEB1D283EB0378017 /* PurchaseManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5FF5379BF209A5997715CF33 /* PurchaseManager.swift */; };
+		C50712E079E4CD359D6CCB2F /* JarfulSheets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7657B1799BDE42156511BA95 /* JarfulSheets.swift */; };
+		C7BC94E4CBE28EEBA80A19DC /* RootTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56719F1085B139CEE1D1A4AF /* RootTabView.swift */; };
+		D4E3782044B65C7101FBBC0F /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB6243F75BE98EDCBFB81324 /* SettingsView.swift */; };
+		D87FCA61D60883FB918E1617 /* JarfulTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 335CA396C315F468305637F1 /* JarfulTests.swift */; };
+		F7EFFC9BD3ADF55E97440910 /* JarfulHomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E459D61976A504F30431697D /* JarfulHomeView.swift */; };
+		FF8BFA1D56E838183177DA46 /* JarfulApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E82A7A30BB12231D6A51C36 /* JarfulApp.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		33C415988A7C98CF6FDFFD35 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B6B88FF3FB131FDF521EA8CA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 43B03A56552225E22112CCAC;
+			remoteInfo = Jarful;
+		};
+		CE6BE8CDC386DBC4071CB27D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B6B88FF3FB131FDF521EA8CA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 43B03A56552225E22112CCAC;
+			remoteInfo = Jarful;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		1070F8DDB2AED58761850DC7 /* JarfulUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JarfulUITests.swift; sourceTree = "<group>"; };
+		2C54DE2AA3014F20DBC69110 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		335CA396C315F468305637F1 /* JarfulTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JarfulTests.swift; sourceTree = "<group>"; };
+		34458E9AC8BA11B949AEFAB3 /* Jarful.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Jarful.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		56719F1085B139CEE1D1A4AF /* RootTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootTabView.swift; sourceTree = "<group>"; };
+		5FF5379BF209A5997715CF33 /* PurchaseManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PurchaseManager.swift; sourceTree = "<group>"; };
+		68150A78EB963B9FC919A4E1 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		7657B1799BDE42156511BA95 /* JarfulSheets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JarfulSheets.swift; sourceTree = "<group>"; };
+		7E82A7A30BB12231D6A51C36 /* JarfulApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JarfulApp.swift; sourceTree = "<group>"; };
+		AB6243F75BE98EDCBFB81324 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		ADEF9E5BD0F08C836D957995 /* JarfulStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JarfulStore.swift; sourceTree = "<group>"; };
+		B67F9F1FFA10E0AF0C77B132 /* Jarful.storekit */ = {isa = PBXFileReference; path = Jarful.storekit; sourceTree = "<group>"; };
+		CE9E7E98C2EBC107FB7B1DC3 /* JarfulTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = JarfulTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D34A73D21CFD436D298A4DF0 /* JarfulModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JarfulModels.swift; sourceTree = "<group>"; };
+		D372A8581AB63AE3CCB82312 /* PaywallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallView.swift; sourceTree = "<group>"; };
+		D4C3F893AC94DB2C80E704BA /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		E459D61976A504F30431697D /* JarfulHomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JarfulHomeView.swift; sourceTree = "<group>"; };
+		EFE859C9E7390BD9D21D586D /* JarfulUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = JarfulUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		1A2EC79192E2CC1464AAF174 /* JarfulUITests */ = {
+			isa = PBXGroup;
+			children = (
+				1070F8DDB2AED58761850DC7 /* JarfulUITests.swift */,
+			);
+			path = JarfulUITests;
+			sourceTree = "<group>";
+		};
+		2D748BE7DC9F0CA4FB5AC729 /* JarfulTests */ = {
+			isa = PBXGroup;
+			children = (
+				335CA396C315F468305637F1 /* JarfulTests.swift */,
+			);
+			path = JarfulTests;
+			sourceTree = "<group>";
+		};
+		47B43630F5BDE001CDB571EF /* Jarful */ = {
+			isa = PBXGroup;
+			children = (
+				68150A78EB963B9FC919A4E1 /* Assets.xcassets */,
+				2C54DE2AA3014F20DBC69110 /* Info.plist */,
+				7E82A7A30BB12231D6A51C36 /* JarfulApp.swift */,
+				E459D61976A504F30431697D /* JarfulHomeView.swift */,
+				D34A73D21CFD436D298A4DF0 /* JarfulModels.swift */,
+				7657B1799BDE42156511BA95 /* JarfulSheets.swift */,
+				ADEF9E5BD0F08C836D957995 /* JarfulStore.swift */,
+				D372A8581AB63AE3CCB82312 /* PaywallView.swift */,
+				5FF5379BF209A5997715CF33 /* PurchaseManager.swift */,
+				56719F1085B139CEE1D1A4AF /* RootTabView.swift */,
+				AB6243F75BE98EDCBFB81324 /* SettingsView.swift */,
+				D4C3F893AC94DB2C80E704BA /* Theme.swift */,
+			);
+			path = Jarful;
+			sourceTree = "<group>";
+		};
+		84B2AD4542494B507F72F3CB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				34458E9AC8BA11B949AEFAB3 /* Jarful.app */,
+				CE9E7E98C2EBC107FB7B1DC3 /* JarfulTests.xctest */,
+				EFE859C9E7390BD9D21D586D /* JarfulUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		DFE928ACF70539CB5E7771AC = {
+			isa = PBXGroup;
+			children = (
+				47B43630F5BDE001CDB571EF /* Jarful */,
+				2D748BE7DC9F0CA4FB5AC729 /* JarfulTests */,
+				1A2EC79192E2CC1464AAF174 /* JarfulUITests */,
+				B67F9F1FFA10E0AF0C77B132 /* Jarful.storekit */,
+				84B2AD4542494B507F72F3CB /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		43B03A56552225E22112CCAC /* Jarful */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4DCE7E9D86E69EED58262295 /* Build configuration list for PBXNativeTarget "Jarful" */;
+			buildPhases = (
+				B4743805BB808F6B7CF35AE7 /* Sources */,
+				307C6ADA8042C6DC8C571718 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Jarful;
+			packageProductDependencies = (
+			);
+			productName = Jarful;
+			productReference = 34458E9AC8BA11B949AEFAB3 /* Jarful.app */;
+			productType = "com.apple.product-type.application";
+		};
+		59AE66466AFF3C49848CCC0B /* JarfulTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 17125FF86FA8141C32B8286D /* Build configuration list for PBXNativeTarget "JarfulTests" */;
+			buildPhases = (
+				2A449031701C5B2AB9CFD005 /* Sources */,
+				092805E4ACA6637D1007552B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7BE9DA03AAEC8108C50B5FC2 /* PBXTargetDependency */,
+			);
+			name = JarfulTests;
+			packageProductDependencies = (
+			);
+			productName = JarfulTests;
+			productReference = CE9E7E98C2EBC107FB7B1DC3 /* JarfulTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		A7190B6D7191DDD61DA3C1C8 /* JarfulUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 459D577A2B0B179A7E3513F5 /* Build configuration list for PBXNativeTarget "JarfulUITests" */;
+			buildPhases = (
+				C531DDE1C03A6C6F3A3AF11A /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3BF5419D681D266A6B12885A /* PBXTargetDependency */,
+			);
+			name = JarfulUITests;
+			packageProductDependencies = (
+			);
+			productName = JarfulUITests;
+			productReference = EFE859C9E7390BD9D21D586D /* JarfulUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B6B88FF3FB131FDF521EA8CA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					43B03A56552225E22112CCAC = {
+						DevelopmentTeam = W7Q885Q59C;
+						ProvisioningStyle = Automatic;
+					};
+					59AE66466AFF3C49848CCC0B = {
+						DevelopmentTeam = W7Q885Q59C;
+						ProvisioningStyle = Automatic;
+					};
+					A7190B6D7191DDD61DA3C1C8 = {
+						DevelopmentTeam = W7Q885Q59C;
+						ProvisioningStyle = Automatic;
+						TestTargetID = 43B03A56552225E22112CCAC;
+					};
+				};
+			};
+			buildConfigurationList = 4A188F6B2810C02DED6C294F /* Build configuration list for PBXProject "Jarful" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = DFE928ACF70539CB5E7771AC;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 84B2AD4542494B507F72F3CB /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				43B03A56552225E22112CCAC /* Jarful */,
+				59AE66466AFF3C49848CCC0B /* JarfulTests */,
+				A7190B6D7191DDD61DA3C1C8 /* JarfulUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		092805E4ACA6637D1007552B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AC2A6F14CFEFFB73C8E86710 /* Jarful.storekit in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		307C6ADA8042C6DC8C571718 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4C2BD600579290F975889CB7 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2A449031701C5B2AB9CFD005 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D87FCA61D60883FB918E1617 /* JarfulTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B4743805BB808F6B7CF35AE7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FF8BFA1D56E838183177DA46 /* JarfulApp.swift in Sources */,
+				F7EFFC9BD3ADF55E97440910 /* JarfulHomeView.swift in Sources */,
+				9DDDB0A3EE2C56DC0D529022 /* JarfulModels.swift in Sources */,
+				C50712E079E4CD359D6CCB2F /* JarfulSheets.swift in Sources */,
+				34022DD5886FB3897A87A4D3 /* JarfulStore.swift in Sources */,
+				4B616FBB6712B07A837C10E3 /* PaywallView.swift in Sources */,
+				B7861C8AEB1D283EB0378017 /* PurchaseManager.swift in Sources */,
+				C7BC94E4CBE28EEBA80A19DC /* RootTabView.swift in Sources */,
+				D4E3782044B65C7101FBBC0F /* SettingsView.swift in Sources */,
+				43AD3E6A69E72BC81564BDC5 /* Theme.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C531DDE1C03A6C6F3A3AF11A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B59A9D44A6DD900BE65F3991 /* JarfulUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		3BF5419D681D266A6B12885A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 43B03A56552225E22112CCAC /* Jarful */;
+			targetProxy = 33C415988A7C98CF6FDFFD35 /* PBXContainerItemProxy */;
+		};
+		7BE9DA03AAEC8108C50B5FC2 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 43B03A56552225E22112CCAC /* Jarful */;
+			targetProxy = CE6BE8CDC386DBC4071CB27D /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		140464767344C5FF74CDD364 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.shimondeitel.jarful.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Jarful.app/Jarful";
+			};
+			name = Debug;
+		};
+		4F9B28AC469AF0EFEE077360 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 2;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = W7Q885Q59C;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		50F96EDC436ACD156530BB65 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.shimondeitel.jarful.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Jarful.app/Jarful";
+			};
+			name = Release;
+		};
+		566D144EA8CEE9CDD4C060EC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Jarful/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.shimondeitel.jarful;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		66BD8E6ADD54EDBFE4879B2C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.shimondeitel.jarful.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = Jarful;
+			};
+			name = Debug;
+		};
+		67816A369EF66796B36188AA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.shimondeitel.jarful.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = Jarful;
+			};
+			name = Release;
+		};
+		7CE3C1E318DAC73B699D5813 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Jarful/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.shimondeitel.jarful;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		A70038F6435E03303CB22A65 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 2;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = W7Q885Q59C;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		17125FF86FA8141C32B8286D /* Build configuration list for PBXNativeTarget "JarfulTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				140464767344C5FF74CDD364 /* Debug */,
+				50F96EDC436ACD156530BB65 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		459D577A2B0B179A7E3513F5 /* Build configuration list for PBXNativeTarget "JarfulUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				66BD8E6ADD54EDBFE4879B2C /* Debug */,
+				67816A369EF66796B36188AA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		4A188F6B2810C02DED6C294F /* Build configuration list for PBXProject "Jarful" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A70038F6435E03303CB22A65 /* Debug */,
+				4F9B28AC469AF0EFEE077360 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		4DCE7E9D86E69EED58262295 /* Build configuration list for PBXNativeTarget "Jarful" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7CE3C1E318DAC73B699D5813 /* Debug */,
+				566D144EA8CEE9CDD4C060EC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B6B88FF3FB131FDF521EA8CA /* Project object */;
+}
